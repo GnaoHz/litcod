@@ -1,0 +1,2 @@
+# litcod
+learn code everyday
